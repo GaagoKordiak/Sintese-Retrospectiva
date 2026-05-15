@@ -1,0 +1,16 @@
+# Ignorar variaveis de ambiente (MUITO IMPORTANTE - Protege sua Chave de API)
+.env
+
+# Ignorar a pasta do ambiente virtual
+venv/
+env/
+.venv/
+
+# Ignorar arquivos de cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# (Opcional) Descomente as linhas abaixo se NAO quiser enviar as planilhas dos alunos para o GitHub
+ arquivos/*.xlsx
+ arquivos/*.csv
